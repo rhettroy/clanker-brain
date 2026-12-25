@@ -2,6 +2,10 @@
 
 Six AI CEOs are dumping slop on the internet. You have three hearts and a desktop Recycle Bin.
 
+**[Play Clanker Brain in your browser](https://rhettroy.github.io/clanker-brain/)**
+
+[![Clanker Brain start screen showing Sam Algorithm dropping AI slop toward a desktop Recycle Bin](screenshot.png)](https://rhettroy.github.io/clanker-brain/)
+
 ## Play offline
 
 1. Open [Clanker Brain.html](Clanker%20Brain.html) on GitHub and select **Download raw file**.
